@@ -42,7 +42,7 @@ strong{font-weight:700}
 <p class="brand">Healthy Together</p>
 <nav><a href="./">🇷🇴 Română</a> <span class="here">🇬🇧 English</span> <a href="fr.html">🇫🇷 Français</a> <a href="es.html">🇪🇸 Español</a> <a href="de.html">🇩🇪 Deutsch</a> <a href="it.html">🇮🇹 Italiano</a> <a href="pt.html">🇵🇹 Português</a> <a href="ru.html">🇷🇺 Русский</a></nav>
 <h1>Privacy policy</h1>
-<p class="version">Version 12</p>
+<p class="version">Version 13</p>
 <p class="intro">Healthy Together is a health and fitness app. This policy explains, briefly and without legalese, what data we use, why, where it goes, how long we keep it and what rights you have. It follows Regulation (EU) 2016&#47;679 (GDPR) and Romanian Law no. 190&#47;2018. The Romanian version is the binding one; this is a translation of it.</p>
 <h2>Who is responsible for your data</h2>
 <p>The data controller is Jianu Mihai-Cristian, Cluj-Napoca, județul Cluj, România. Contact: jianuinteractivesoftware@gmail.com — a private individual, not a company. For anything to do with your data, write to the e-mail address above and we answer within 30 days at the latest, as Article 12(3) GDPR requires.</p>
@@ -81,7 +81,7 @@ strong{font-weight:700}
 <h2>Who receives data</h2>
 <p>We do not sell and do not give data to anyone for their own purposes. The list below is complete, and consists only of providers who process data for us so the app can work, plus the two the app asks a question of at your request.</p>
 <p><strong>Google Ireland Limited &#47; Google LLC</strong> — Firebase: the database, authentication, server functions and the anti-abuse check on the app. A processor, under the Firebase processing contract.</p>
-<p><strong>Google</strong> — the ML Kit library built into the app, for reading a machine’s display. It receives neither the image nor the figures; it receives diagnostics about itself, including a per-installation identifier. See the scanner section.</p>
+<p><strong>Google</strong> — the ML Kit library built into the app, for reading a cardio machine’s display, the barcode on a packet and the nutrition table printed on it. It receives neither the image nor the figures; it receives diagnostics about itself, including a per-installation identifier. See the scanner section.</p>
 <p><strong>Google Play (Play Integrity) and Apple (App Attest)</strong> — when the app asks the server for something, it first proves it really is our app on a real phone, so that not just anybody can write into the database. The check is done by the phone’s own system; what leaves is an attestation about the app and the device, not about you, and it contains no health data.</p>
 <p><strong>Open Food Facts</strong> (a non-profit association, France) — only the barcode or the words you typed into the search, when you press “Find the product”. No name, no e-mail, no account, no food diary, no device identifier. The answer (the product name and its nutritional values) stays on your phone so it works without signal the second time, and is deleted with your account data.</p>
 <p><strong>Open-Meteo</strong> (Germany) — for the temperature on the Home page. It does not start by itself: the first time, you press the row that offers it, and if you refuse location the row disappears. One single pair of coordinates leaves, <strong>rounded to two decimals</strong> — somewhere between a hundred metres and a kilometre, enough for how many degrees it is outside and far too little to say which street you are on. Your exact position never leaves, your name and identifiers never leave, and no history is kept: one reading stays on the phone, the current one. The city name is not asked of anybody — it is found on the phone.</p>
@@ -118,14 +118,14 @@ strong{font-weight:700}
 <p>The app is not directed at people under 16 and we do not ask them to create an account. Sixteen is the age set by Article 8 GDPR and taken up as such by Law no. 190&#47;2018 in Romania. We do not knowingly collect data from children below that age; if you learn that a child has given us data, write to us and we delete it without delay.</p>
 <h2>Photographing a plate</h2>
 <p>When you press “Photograph” in Nutrition → The Plate, the picture leaves your phone and goes to a Google model, which says what food it can see and roughly what it weighs, so you do not have to type it.</p>
-<p>• One image leaves, resized on the phone before it goes — 1024 pixels on the long edge. The twelve-megapixel original never exists.<br>• Your name, e-mail address, account and food diary do not go. Only the picture and the question.<br>• It happens <strong>outside the European Union</strong>. Gemini 3 models are reachable only at the “global” location; there is no European one for them. The safeguards are the same as for sign-in: Google&#39;s certification under the EU–U.S. Data Privacy Framework and the Standard Contractual Clauses.<br>• <strong>No model is trained on your photograph.</strong> We use the Google Cloud path (Agent Platform, formerly Vertex AI), covered by the Cloud processing contract — not the free developer interface, where data may be used to improve Google&#39;s products.<br>• The picture is stored neither by us nor on the phone. It is sent, the answer comes back, it is dropped.<br>• The model is never asked how many calories there are. We ask it which food and how many grams; the calories come from the app&#39;s own tables. A model cannot put an invented number into your diary.<br>• At most twelve photographs a day, per account.</p>
+<p>• One image leaves, resized on the phone before it goes — 1280 pixels on the long edge. The twelve-megapixel original never exists.<br>• Your name, e-mail address, account and food diary do not go. Only the picture and the question.<br>• It happens <strong>outside the European Union</strong>. Gemini 3 models are reachable only at the “global” location; there is no European one for them. The safeguards are the same as for sign-in: Google&#39;s certification under the EU–U.S. Data Privacy Framework and the Standard Contractual Clauses.<br>• <strong>No model is trained on your photograph.</strong> We use the Google Cloud path (Agent Platform, formerly Vertex AI), covered by the Cloud processing contract — not the free developer interface, where data may be used to improve Google&#39;s products.<br>• The whole picture is stored nowhere: it is sent, the answer comes back, it is dropped. What stays on your phone is a small square cut out of it for each food that was recognised, so the journal shows a picture of your own meal instead of an icon. They live in the app&#39;s private folder — not in the gallery, not in the phone&#39;s backups — they go nowhere, they are deleted with the account, and past the last two hundred the oldest fall off by themselves.<br>• The model is never asked how many calories there are. We ask it which food and how many grams; the calories come from the app&#39;s own tables. A model cannot put an invented number into your diary.<br>• At most eight photographs a day, per account.</p>
 <p>None of this happens by itself. Without your press the camera does not open and nothing leaves — you can write the meal by hand or scan a barcode, and both work with no internet.</p>
 <h2>Changes</h2>
 <p>If we change how we use data, we update this policy, raise its version number and ask for your agreement again before the change affects you. The version you are reading is written under the title. The policy is available at any time in the app, at Settings → Privacy &amp; data, and at the public address on the store listing.</p>
 
 <hr>
 <h1>Terms of use</h1>
-<p class="version">Version 12</p>
+<p class="version">Version 13</p>
 <p class="intro">By using Healthy Together you agree to the rules below. They are written to be read, not to put you off. The Romanian version is the binding one; this is a translation of it.</p>
 <h2>Who provides the app</h2>
 <p>Healthy Together is provided by Jianu Mihai-Cristian, Cluj-Napoca, județul Cluj, România. Contact: jianuinteractivesoftware@gmail.com, a private individual. It is not a company, and the app is not affiliated with any health insurer, gym or supplement manufacturer.</p>
@@ -164,6 +164,8 @@ strong{font-weight:700}
 <h2>How to contact us</h2>
 <p>Write to us at jianuinteractivesoftware@gmail.com. The postal address and the name of the controller are in the first section of the privacy policy.</p>
 
+<hr>
+<p><a href="delete-en.html">How to delete your account and data</a></p>
 <footer><p>Jianu Mihai-Cristian<br>Cluj-Napoca, județul Cluj, România<br><a href="mailto:jianuinteractivesoftware@gmail.com">jianuinteractivesoftware@gmail.com</a></p></footer>
 </main>
 </body>
